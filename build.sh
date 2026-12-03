@@ -18,7 +18,7 @@ if [ ! -d "fontconfig" ]
 then
   git clone https://gitlab.freedesktop.org/fontconfig/fontconfig.git
   cd fontconfig
-  git checkout 2.18.3
+  git checkout 2.18.4
   cd ..
 fi
 
